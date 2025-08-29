@@ -49,6 +49,7 @@ def axf2bin_prepend_head(output_file, input_file, symbol, map_file):
 def ameba_axf2bin_fw_pack(target_dir, output_file, *input_files):
     cmd = [utils.VENV_PYTHON_EXECUTABLE, NUWA_SDK_AXF2BIN_SCRIPT, '--post-build-dir', target_dir,
            'fw_pack', '-o', output_file, *input_files]
+    print(cmd)
     subprocess.run(cmd)
 
 def concatenate_files(input_files, output_file):

@@ -36,6 +36,11 @@
 			"name": "update",
 			"script": "scripts/update.py",
 			"help": "update the SDK workspace"
+		},
+		{
+			"name": "gdb",
+			"script": "scripts/jlink_scripts/gdb.py",
+			"help": "Flash via SWD"
 		}
 	]
 }
